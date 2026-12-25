@@ -32,7 +32,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=donut&langs_count=6&theme=nightowl
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_PAT }}
 
       - name: Generate pin card
         uses: stats-organization/github-readme-stats-action@v2
@@ -40,7 +40,7 @@ jobs:
           card: pin
           options: username=stats-organization&repo=github-readme-stats&theme=nightowl
           path: profile/pin-stats-organization-github-readme-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_PAT }}
 
       - name: Commit cards
         run: |
