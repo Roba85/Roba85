@@ -41,6 +41,14 @@ jobs:
           options: username=stats-organization&repo=github-readme-stats&theme=nightowl
           path: profile/pin-stats-organization-github-readme-stats.svg
           token: ${{ secrets.STATS_PAT }}
+          
+      - name: Generate torphy card
+        uses: ryo-ma/github-profile-trophy@master
+        with: 
+          username: ${{ github.repository_owner }}
+          output_path: profile/trophy.svg
+          theme: tokyonight
+          token: ${{ secrets.STATS_PAT }}
 
       - name: Commit cards
         run: |
