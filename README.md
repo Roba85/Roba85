@@ -19,9 +19,6 @@
 ## 🏆 GitHub Trophies
 <img src="profile/trophy.svg" alt="GitHub Trophies">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=catppuccin_mocha)
-
 ### 🔝 Notable Contributions
 [Power Teams:](https://github.com/Power-Teams) Developing an agentic issue management extension using React, Python, FastAPI, LangGraph and PostgreSQL<br/>
 [HustleHub:](https://github.com/Welly0007/hustleHub) Developed dynamic user interactions using AJAX, with backend logic in Django and responsive frontend components using HTML and CSS.<br/>
